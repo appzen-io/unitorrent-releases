@@ -13,14 +13,9 @@
 
 ## 처음 열 때
 
-아직 Apple과 Microsoft의 개발자 인증을 받지 않아 처음 한 번은 경고가 나옵니다.
+**Mac**: 다운로드한 파일을 열고 UniTorrent를 응용 프로그램 폴더로 옮긴 뒤 엽니다. 인터넷에서 다운로드한 앱이라는 확인 창이 나오면 **열기**를 누릅니다.
 
-**Mac**
-1. 다운로드한 파일을 열고 UniTorrent를 응용 프로그램 폴더로 옮깁니다.
-2. UniTorrent를 엽니다. 확인할 수 없다는 경고가 나오면 닫습니다.
-3. 시스템 설정 → 개인정보 보호 및 보안으로 가서, 아래쪽의 UniTorrent 안내 옆에 있는 **그래도 열기**를 누릅니다.
-
-**Windows**: “Windows의 PC 보호” 창이 나오면 **추가 정보**를 누르고 **실행**을 누릅니다.
+**Windows**: 아직 Microsoft의 개발자 인증을 받지 않아 “Windows의 PC 보호” 창이 나올 수 있습니다. **추가 정보**를 누르고 **실행**을 누릅니다.
 
 ## English
 
@@ -28,7 +23,7 @@ A torrent app that plays videos and music while they download.
 
 **[Download the latest version](https://github.com/appzen-io/unitorrent-releases/releases/latest)**: `…-Mac.dmg` for Macs with Apple silicon (macOS 12 or later), `…-Windows.exe` for 64-bit Windows. The other files are used by the app to update itself. Once installed, UniTorrent downloads new versions and lets you know.
 
-The app isn’t notarized by Apple or signed for Windows yet, so you’ll see a warning the first time:
+The first time you open it:
 
-- **Mac**: Move UniTorrent to Applications and open it. Close the warning, go to System Settings → Privacy & Security, and click **Open Anyway** next to the message about UniTorrent.
-- **Windows**: If “Windows protected your PC” appears, click **More info**, then **Run anyway**.
+- **Mac**: Move UniTorrent to Applications and open it. When macOS says it was downloaded from the internet, click **Open**.
+- **Windows**: The app isn’t signed for Windows yet. If “Windows protected your PC” appears, click **More info**, then **Run anyway**.
